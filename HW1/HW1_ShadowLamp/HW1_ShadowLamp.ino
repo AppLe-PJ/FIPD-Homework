@@ -1,4 +1,4 @@
-const byte PRESSED = HIGH;
+const byte PRESSED = LOW;
 const byte BUTTON_PIN = 2;
 const byte RED_PIN = 10, GREEN_PIN = 11, BLUE_PIN = 9;
 

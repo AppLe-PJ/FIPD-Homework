@@ -1,4 +1,4 @@
-const byte PRESSED = HIGH;
+const byte PRESSED = LOW;
 const byte BUTTON_PIN = 2;
 const byte LED_PIN = 3;
 void setup() {
